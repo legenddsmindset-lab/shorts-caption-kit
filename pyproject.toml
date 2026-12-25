@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-caption-kit"
+version = "0.1.0"
+description = "Word-by-word SRT/ASS captions and a hook checker for YouTube Shorts, Reels and TikTok scripts. Standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Hamza" }]
+keywords = ["captions", "subtitles", "srt", "ass", "youtube-shorts", "video"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+shorts-caption-kit = "shorts_caption_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
